@@ -766,6 +766,8 @@
       font-weight: 700;
     }
 
+    #human-review { scroll-margin-top: 76px; }
+
     .human-review-intro {
       color: var(--muted);
       line-height: 1.55;
@@ -1181,36 +1183,37 @@
 
     <section class="wide-panel" id="human-review" aria-label="Human Review">
       <div class="soft-section-title">
-        <h2>Human Review（試聴・確認）</h2>
-        <span>Music側の人間レビュー待ちを、Desk上でSYNC文脈と並べて確認します。</span>
+        <h2>試聴と聴き直し</h2>
+        <span>残したい音、調整したいところ、再生の不具合を分けて記録できます。</span>
       </div>
       <p class="human-review-intro">
-        実装で即断しないほうがよい聴感・導線・名称の確認待ちです。
-        <code>SYNC</code> や <code>Desk</code> は自動PR/自動mergeではなく、
-        人間が次の小PRを選ぶための地図として扱います。
+        <a href="https://music-stack.pages.dev/listen.html" target="_blank" rel="noopener noreferrer">Listenで選ぶ ↗</a>　
+        <a href="https://music-stack.pages.dev/lyric-lab.html#listen-notes" target="_blank" rel="noopener noreferrer">試聴メモから聴き直す ↗</a>　
+        <a href="https://music-stack.pages.dev/lyric-lab.html?tool=desk#listen-notes" target="_blank" rel="noopener noreferrer">Deskの使い心地をメモ ↗</a>
+        <br>同時に鳴らさず、一つずつ止めて比較します。メモにSYNCの内容や演奏は渡しません。
       </p>
 
       <section class="human-review-block">
-        <h3>本番 URL（試聴・実機確認用）</h3>
+        <h3>音の違いを試す</h3>
         <p class="human-review-note">
-          確認待ちの本番ページ。クリックで GitHub Pages 本番を別タブで開く。
+          いま聴いている画面の「試聴メモ」を使うと、あとで同じ曲や景色に戻れます。
         </p>
         <ul>
-          <li><a href="https://quietbriony.github.io/Music/fm.html" target="_blank" rel="noopener">Hazama FM</a> — genre-flavor 弱端末 light ゲート（v359）+ 画面内 <code>⚙ auto / 🪶 light / 💎 full</code> トグル（v360）。同時起動音で詰まり減ったか / トグルで音が切り替わるか</li>
+          <li><a href="https://quietbriony.github.io/Music/fm.html" target="_blank" rel="noopener">Hazama FM</a> — 場面が変わるとき、音量や低音が飛び出さないか。</li>
           <li><a href="https://quietbriony.github.io/Music/fm.html?aiLight=1" target="_blank" rel="noopener">Hazama FM（軽量強制 <code>?aiLight=1</code>）</a> — light パスをどの端末でも試聴（重い端末向け FX 軽量化の効きを確認）</li>
           <li><a href="https://quietbriony.github.io/Music/fm.html?focusDepth=5" target="_blank" rel="noopener">Hazama FM（40Hz depth 5%）</a> — BL-004 A/B 用（通常の fm.html が 8%）</li>
           <li><a href="https://quietbriony.github.io/Music/" target="_blank" rel="noopener">Music Core Rig</a> — 出音 / AUTO MIX / ACID</li>
-          <li><a href="https://quietbriony.github.io/Music/band-room.html" target="_blank" rel="noopener">Band Room</a> — 原音 / AI 再現の合奏卓（Music 内だが独自改善の別アプリ）。原音の音切れ全面対策（v352–v358: 常時リバーブ撤去・master light ゲート・AI→原音 で synth band 破棄・stem 端末ゲート・iPhone watchdog/軽め盛り）。スマホで原音が止まらず鳴り続けるか / AI→原音 切替後にプチが残らないか</li>
+          <li><a href="https://music-stack.pages.dev/band-room.html?band=tabasco&amp;song=under-the-moon&amp;mode=original&amp;t=172&amp;cue=1" target="_blank" rel="noopener noreferrer">Band Room・Under the Moon 2:52</a> — ライブ原音とAI再現で、声に続いてドラムとベースが戻る瞬間を比較。</li>
           <li><a href="https://quietbriony.github.io/chill/" target="_blank" rel="noopener">chill（radio）</a> — harmonic spine / 復帰修正 / long-form weather（数分で景色が移る）</li>
-          <li><a href="https://quietbriony.github.io/chill/session.html" target="_blank" rel="noopener">chill（trio session）</a></li>
-          <li><a href="https://quietbriony.github.io/namima/" target="_blank" rel="noopener">namima</a> — 潮 tide + self-voice（Tap 後は自走）+ 水面の音画同期</li>
-          <li><a href="https://quietbriony.github.io/drum-floor/" target="_blank" rel="noopener">drum-floor</a> — 🎤 バンドを聴いて鳴らす（mic 追従）/ phrase coherence</li>
+          <li><a href="https://quietbriony.github.io/chill/session.html" target="_blank" rel="noopener">Chill Trio</a> — ベースを一度休ませて、ピアノの余韻を聴き比べる。</li>
+          <li><a href="https://quietbriony.github.io/namima/?scene=garden_morning" target="_blank" rel="noopener noreferrer">Namima・朝の庭</a> — 一音に触れ、手を離す。葉がふたたび開く間を夕方のこだまと比べる。</li>
+          <li><a href="https://quietbriony.github.io/drum-floor/" target="_blank" rel="noopener">Drum Floor</a> — キックの芯、ハットの細かさ、止めたときの余韻を聴く。</li>
           <li><a href="https://quietbriony.github.io/openclaw/" target="_blank" rel="noopener">OpenClaw Desk</a>（このページ）</li>
         </ul>
       </section>
 
       <section class="human-review-block">
-        <h3>直近の出荷（試聴 / 実機で確認）</h3>
+        <h3>以前の確認項目（2026年6月）</h3>
         <p class="human-review-note">
           2026-06-13 セッションで出した変更。ship-then-verify — Pages で聴いて / 実機で触って確認する。正本は <code>docs/autonomy/BACKLOG.md</code>（BL-026 / BL-027）。
         </p>

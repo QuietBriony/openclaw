@@ -27,6 +27,10 @@ function cliValue(name) {
 }
 
 const indexHtml = readText("index.html");
+for (const query of ["", "?tool=desk"]) {
+  const href = `https://music-stack.pages.dev/lyric-lab.html${query}#listen-notes`;
+  assert(indexHtml.includes(`href="${href}" target="_blank" rel="noopener noreferrer"`), "Missing review link " + href);
+}
 const manifest = JSON.parse(readText("manifest.webmanifest"));
 const sw = readText("sw.js");
 

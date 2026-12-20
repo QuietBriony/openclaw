@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "openclaw-pwa";
-const VERSION = `${CACHE_PREFIX}-v5`;
+const VERSION = `${CACHE_PREFIX}-v6`;
 
 const PRECACHE_URLS = [
   "./",
